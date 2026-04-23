@@ -1,0 +1,30 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Abaqus / SIMULIA generated files
+*.abq
+*.cid
+*.com
+*.dat
+*.inp
+*.ipm
+*.lck
+*.log
+*.mdl
+*.msg
+*.odb
+*.odb_f
+*.pac
+*.prt
+*.res
+*.sel
+*.sim
+*.simdir/
+*.sta
+*.stt
+*.023
+
+# Local generated reports
+sarrus_baseline_explicit_report.txt
